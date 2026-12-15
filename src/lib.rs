@@ -356,7 +356,7 @@ impl Step {
 
 impl Display for Step {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "{} {}", &self.keyword, &self.value)
+        write!(f, "{} {}", self.keyword, self.value)
     }
 }
 
